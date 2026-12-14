@@ -1,4 +1,4 @@
-# 📈 Serverless Stock Market Intelligence ETL Pipeline
+# 📈 Stock Market Intelligence & Anomaly Detection Using AWS
 
 ## Overview
 
